@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tables, 
+           Lists, 
+           ID,
+           Class, 
+           Block va Inline elementlar,
+           Div va Span, 
+    </title>
+    <style>
+        table {
+            border-collapse: collapse;
+            width: 100%;
+        }
+        th, td {
+            border: 1px solid black;
+            padding: 5px;
+        }
+        thead {
+            text-align: left;
+        }
+        .meva {
+            width: 80%;
+        }
+        #tekst1 {
+            background-color: blue;
+            font-family: 'Courier New', Courier, monospace;
+            color: yellow;
+            font-size: 32px;
+        }
+        #tekst2 {
+            background-color: red;
+            font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+            color: aqua;
+            font-size: 32px;
+        }
+        .paragraph {
+            color: yellowgreen;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            text-align: center;
+            font-size: 20px;
+    } 
+    .container1 {
+        background-color: aqua;
+        font-family: cursive;
+    }  
+    #container2 {
+        color: red;
+    }
+    #container3 {
+        background-color: yellow;
+    }          
+    #container4 {
+        color: blue;
+        font-size: 20px;
+        font-weight: bold;
+    }                       
+    
+    </style>
+</head>
+<h1>Tables</h1>
+<body>
+    <table>
+        <thead>
+            <tr>
+                <th>#</th>
+                <th>Familiya</th>
+                <th>Yosh</th>
+                <th>Qiziqishi</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>1</td>
+                <td>Ergasheva</td>
+                <td>23</td>
+                <td>Dasturlash</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>Anvarova</td>
+                <td>25</td>
+                <td>Kitob o'qish</td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>Aliqulova</td>
+                <td>24</td>
+                <td>Til o'rganish</td>
+            </tr>
+            <tr>
+                <td>4</td>
+                <td>Zakiryayeva</td>
+                <td>21</td>
+                <td>Dars o'tish</td>
+            </tr>
+        </tbody>
+    </table>
+    <br><br>
+    <table class="meva">
+        <thead>
+            <tr>
+                <th>№</th>
+                <th>Mevalar</th>
+                <th>Sabzavotlar</th>
+                <th>Quruq mevalar</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>1</td>
+                <td>olma</td>
+                <td>sholg'om</td>
+                <td>pista</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>gilos</td>
+                <td>bodring</td>
+                <td>bodom</td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>banan</td>
+                <td>pamidor</td>
+                <td>keshyu</td>
+            </tr>
+        </tbody>
+    </table>
+    
+    <br><br><br><hr>
+    <h1>Lists</h1>
+
+    <h3>Davlatlar ro'yxati:</h3>
+    <ol>
+        <li>O'zbekiston
+            <ol>
+                <li>Toshkent</li>
+                <li>Samarqand
+                    <ul>
+                        <li>Bulung'ur</li>
+                        <li>Jomboy</li>
+                        <li>Urgut</li>
+                        <li>Payariq</li>
+                    </ul>
+                </li>
+                <li>Buxoro</li>
+                <li>Xorazm</li>
+            </ol>
+        </li>
+        <li>Qozog'oston</li>
+        <li>Tojikiston</li>
+        <li>Qirg'iziston</li>
+        <li>Avg'oniston</li>
+    </ol>
+    <h3>Qit'alar</h3>
+    <ul>
+        <li>Osiyo</li>
+        <li>Afrika</li>
+        <li>Amerika:
+            <ul>
+                <li>Shimoliy Amerika</li>
+                <li>Janubiy Amerika</li>
+            </ul>
+        </li>
+        <li>Antarktida</li>
+        <li>Yevropa</li>
+        <li>Avstraliya</li>
+    </ul><br><br><hr>
+    <h1>Class va ID</h1>
+    <h3 id="tekst1">What is Lorem Ipsum?</h3>
+    <p class="paragraph">Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since 1966, when designers at Letraset and James Mosley, the librarian at St Bride Printing Library in London, took a 1914 Cicero translation and scrambled it to make dummy text for Letraset's Body Type sheets. It has survived not only many decades, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised thanks to these sheets and more recently with desktop publishing software like Aldus PageMaker and Microsoft Word including versions of Lorem Ipsum.</p>
+    <h3 id="tekst2">Where does it come from?</h3>
+    <p class="paragraph">Contrary to popular belief, Lorem Ipsum is not simply random text. It has roots in a piece of classical Latin literature from 45 BC, making it over 2000 years old. Richard McClintock, a Latin professor at Hampden-Sydney College in Virginia, looked up one of the more obscure Latin words, consectetur, from a Lorem Ipsum passage, and going through the cites of the word in classical literature, discovered the undoubtable source.</p>
+    <br> <hr>
+    <h1>Block va ID</h1>
+    <h2>Block elementlar har doim yangi liniyadan boshlanadi</h2>
+    <p>Block elementlar har doim o'ziga berilgan kenglikni maksimal egallaydi</p>
+    <p>
+        <a href="https://google.ru" target="_blank">Google sahifasiga o'tish</a>
+    </p>
+    <a href="https://youtube.com" target="_blank">Youtube.com ga o'tish</a><br><hr>
+    <h1>Div va Span</h1>
+    <div class="container1">
+        <h3>Div eng ko'p uchraydigan Block element hisoblanadi</h3>
+        <p>Div elementlar block elementlar uchun <span id="container2">container</span> vazifasini bajaradi</p>
+    </div>
+    <span id="container3">Span tagi <span id="container4">Inline elementlar uchun Container</span> vazifasini bajaradi va tekstni ma'lum bir qismiga stil bermoqchi bolsan span tagidan ishlatamiz</span>
+</body>
+</html>

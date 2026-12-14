@@ -1,0 +1,48 @@
+.navbar {
+    background-color: rgb(40, 42, 53);
+    height: 80px;
+    text-align: center;
+    word-spacing: 20px;
+    font-size: 25px;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: white;
+    line-height: 80px;
+}
+
+.html h1 {
+    font-size: 40px;
+}
+
+.about {
+    background-color: rgb(217, 238, 225);
+}
+
+.butn {
+    height: 50px;
+    font-size: 18px;
+    background-color: #04aa6d;
+    cursor: pointer;
+    color: #ffffff;
+    border-color: #04aa6d;
+}
+
+.about .butn-2 {
+    background-color: black;
+}
+
+.about p {
+   line-height: 40px;
+   text-indent: 20px;
+}
+
+.heading2 {
+    text-transform: uppercase;
+}
+
+.easy-learning *, .html-examples * {
+    text-indent: 20px;
+    line-height: 40px;
+}
